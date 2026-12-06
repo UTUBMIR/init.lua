@@ -1,0 +1,24 @@
+return {
+  --   'zbirenbaum/copilot.lua',
+  --   cmd = 'Copilot',
+  --   -- event = 'InsertEnter', -- Lazy load when you start typing
+  --   keys = {
+  --     { '<C-]>', mode = 'i' },
+  --   },
+  --   config = function()
+  --     require('copilot').setup {
+  --       suggestion = {
+  --         enabled = true,
+  --         auto_trigger = false,
+  --         keymap = {
+  --           accept = '<C-]>', -- Ctrl + ] to accept suggestion
+  --           accept_word = "<M-'>",
+  --           next = '<M-]>', -- Alt + ] for next suggestion/trigger suggestion
+  --           prev = '<M-[>', -- Alt + [ for previous suggestion
+  --           dismiss = '<C-[>', -- Ctrl + [ to hide suggestion
+  --         },
+  --       },
+  --       panel = { enabled = false },
+  --     }
+  --   end,
+}

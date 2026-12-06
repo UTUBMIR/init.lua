@@ -1,0 +1,38 @@
+return {
+  {
+    'hmdfrds/focal.nvim',
+    dependencies = { 'stevearc/oil.nvim' },
+    -- cmd = 'FocalToggle',
+    keys = {
+      { '<leader>p', '<cmd>FocalToggle<cr>', desc = 'Toggle Image Preview' },
+    },
+    opts = {
+      enabled = true,
+      border = 'rounded',
+      winblend = 0,
+      zindex = 100,
+      title = true,
+      min_width = 10,
+      min_height = 5,
+      max_width = 300,
+      max_height = 280,
+      max_width_percent = 90,
+      max_height_percent = 90,
+      max_file_size_mb = 5,
+      debounce_ms = 0,
+      col_offset = 4,
+      row_offset = 1,
+      backend = nil,
+      extensions = nil,
+      chafa = {
+        format = 'symbols',
+        color_space = nil,
+        animate = true,
+        max_output_bytes = 1048576,
+      },
+      render_timeout_ms = 10000,
+      on_show = nil,
+      on_hide = nil,
+    },
+  },
+}
