@@ -1,6 +1,7 @@
 return {
   'GustavEikaas/easy-dotnet.nvim',
   dependencies = { 'nvim-lua/plenary.nvim', 'mfussenegger/nvim-dap', 'nvim-telescope/telescope.nvim' },
+  cmd = { 'Dotnet' },
   ft = { 'cs' },
   config = function()
     local dotnet = require 'easy-dotnet'
